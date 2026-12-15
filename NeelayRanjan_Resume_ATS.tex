@@ -117,14 +117,15 @@
   \resumeSubHeadingListStart
 
     \resumeSubheading
-      {NASA Ames Research Center}{May 2026 -- Present}
+      {NASA Ames Research Center}{May -- Dec 2026}
       {Aviation Systems Division (Code AF)}{Moffett Field / Mountain View, CA}
       \resumeSubRoleListStart
-        \resumeSubSubheading{GenAI Applied Research Intern, SHIFT}{Aug 2026 -- Present}
+        \resumeSubSubheading{GenAI Applied Research Intern, SHIFT}{Aug -- Dec 2026}
         \resumeItemListStart
-        \resumeItem{Fine-tuned a single 1.7B speech model (Qwen3-ASR) to write the transcript and the structured clearance from air traffic control (ATC) radio audio in one pass. On 967 expert-labeled utterances from six en route centers, each held out in turn, it reaches \textbf{43.4\% exact match vs.\ 27.9\% for a Whisper + T5 cascade}.}
-        \resumeItem{Showed the single model matches a cascade that adds a 27B LLM parser (40.6\%), with no handoff where errors compound.}
+        \resumeItem{Fine-tuned a single 1.7B speech model (Qwen3-ASR) to write the transcript and the structured clearance from air traffic control (ATC) radio audio in one pass. On 967 expert-labeled utterances from six en route centers, each held out in turn, it reaches \textbf{43.4\% exact match vs.\ 27.9\% for the team's Whisper + T5 pipeline}.}
+        \resumeItem{Matched a two-stage pipeline with a 27B LLM parser (40.6\%) at \textbf{2.8$\times$ the speed and under a fifth of the GPU memory}.}
         \resumeItem{Built a synthetic radio speech pipeline (text-to-speech voices, simulated VHF interference, an ASR quality filter) that produced $\sim$277,000 training clips and \textbf{added 7.5 points of exact match} at a 1:3 real-to-synthetic mix.}
+        \resumeItem{Built a multi-annotator labeling tool that pre-fills model predictions and queues the least-confident of 2,209 unlabeled clips first.}
         \resumeItemListEnd
         \vspace{4pt}
         \resumeSubSubheading{GenAI Applied Research Intern, SLAAC}{May -- Aug 2026}
@@ -179,7 +180,7 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Generative modeling}{: diffusion (x0 / v-prediction), energy-based models, foundation-model adaptation (SAM), transformers, LLM fine-tuning \& RAG, safety-critical AI, interpretability, multimodal pipelines} \\
+     \textbf{Generative modeling}{: diffusion (x0 / v-prediction), energy-based models, foundation-model adaptation (SAM), transformers, LLM fine-tuning (QLoRA) \& RAG, speech recognition (ASR), synthetic data, safety-critical AI, interpretability, multimodal pipelines} \\
      \textbf{ML engineering}{: Python, C/C++, CUDA, PyTorch, transfer learning, medical image segmentation, quantization, Docker, Slurm / H100, W\&B, Linux / cluster administration, Git} \\
      \textbf{Hardware / edge}{: PCB design, ultra-low-power inference, embedded ML}
     }}
